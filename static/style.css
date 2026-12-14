@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffd6e7, #ffb3d9, #ffe6f0);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.container {
+  background: #fff9fc;
+  padding: 30px;
+  border-radius: 22px;
+  border: 2px solid #ffc2dc;
+  box-shadow: 0 10px 28px rgba(244, 114, 182, 0.22);
+  width: 700px;
+  max-width: 95%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #be185d;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  background: #ffe4ef;
+  color: #9d174d;
+  font-weight: bold;
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #fbcfe8;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #ff7eb6, #ff4d94);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(255, 77, 148, 0.3);
+}
+
+.btn.primary:hover {
+  background: linear-gradient(135deg, #ff66a8, #f43f8e);
+}
+
+.btn.danger {
+  background: linear-gradient(135deg, #ff85a1, #fb6f92);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(251, 111, 146, 0.25);
+}
+
+.btn.danger:hover {
+  background: linear-gradient(135deg, #ff7096, #f25c84);
+}
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1.5px solid #ffd1e6;
+  box-shadow: 0 6px 16px rgba(244, 114, 182, 0.14);
+  transition: 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #ff8dc7;
+  box-shadow: 0 10px 20px rgba(244, 114, 182, 0.22);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #831843;
+}
+
+.card p {
+  margin-bottom: 15px;
+  color: #9d5270;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form label {
+  margin-bottom: 6px;
+  color: #9d174d;
+  font-weight: 600;
+}
+
+.form input {
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1.5px solid #f9a8d4;
+  background: #fffdfd;
+  color: #4a0d27;
+  transition: 0.25s ease;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #ec4899;
+  box-shadow: 0 0 8px rgba(236, 72, 153, 0.3);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.empty {
+  text-align: center;
+  color: #9d5270;
+  margin-top: 20px;
+}
